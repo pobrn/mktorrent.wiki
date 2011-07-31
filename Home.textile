@@ -9,3 +9,8 @@ h3. An exclude flag to keep certain files out of torrents
 Perhaps something like
 
 <code>mktorrent -a http://lala.com/announce.php -x '*~' mytorrent</code>
+
+H1. Trouble using mktorrent after make install
+
+Remember to use the same flags for make install as for make.
+
