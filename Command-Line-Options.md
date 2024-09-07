@@ -1,26 +1,26 @@
 <pre>
 mktorrent 1.1 (c) 2007, 2009 Emil Renner Berthing
 
-Usage: mktorrent [OPTIONS] <target directory or filename>
+Usage: mktorrent [OPTIONS] &lt;target directory or filename&gt;
 
 Options:
--a, --announce=<url>[,<url>]* : specify the full announce URLs
+-a, --announce=&lt;url&gt;[,&lt;url&gt;]* : specify the full announce URLs
                                 at least one is required
                                 additional -a adds backup trackers
--c, --comment=<comment>       : add a comment to the metainfo
+-c, --comment=&lt;comment&gt;       : add a comment to the metainfo
 -d, --no-date                 : don't write the creation date
 -h, --help                    : show this help screen
--l, --piece-length=<n>        : set the piece length to 2^n bytes,
+-l, --piece-length=&lt;n&gt;        : set the piece length to 2^n bytes,
                                 default is 18, that is 2^18 = 256kb
--n, --name=<name>             : set the name of the torrent
+-n, --name=&lt;name&gt;             : set the name of the torrent
                                 default is the basename of the target
--o, --output=<filename>       : set the path and filename of the created file
-                                default is <name>.torrent
+-o, --output=&lt;filename&gt;       : set the path and filename of the created file
+                                default is &lt;name&gt;.torrent
 -p, --private                 : set the private flag
--s, --source=<source>         : add source string embedded in infohash
--t, --threads=<n>             : use <n> threads for calculating hashes
+-s, --source=&lt;source&gt;         : add source string embedded in infohash
+-t, --threads=&lt;n&gt;             : use &lt;n&gt; threads for calculating hashes
                                 default is the number of CPU cores
 -v, --verbose                 : be verbose
--w, --web-seed=<url>[,<url>]* : add web seed URLs
+-w, --web-seed=&lt;url&gt;[,&lt;url&gt;]* : add web seed URLs
                                 additional -w adds more URLs
 </pre>
